@@ -1,4 +1,4 @@
-Django==5.2.17
+Django==5.2.20
 django-stubs-ext==6.1.0
 
 black==26.5.1
